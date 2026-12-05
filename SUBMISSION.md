@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/its-musthafa/yubi-challenge-voice-audit-rehearsal
 
-**Target Commit Hash:** given in the submission form
+**Target Commit Hash:** 91e601278aece50367ec74d8feb2516d06dcf407
 
 ## 1. Problem Definition
 
